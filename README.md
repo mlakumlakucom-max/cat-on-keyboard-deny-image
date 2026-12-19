@@ -17,5 +17,5 @@ python3 main.py
 ```
 
 Writes `entry.png` (1024×1024) to `$MAKEFUN_OUTPUT_DIR` if set, otherwise
-to `./out/`. Pillow only, fully deterministic — no randomness beyond fixed
+to `./out/`. Python standard library only, fully deterministic — no randomness beyond fixed
 seeds, no external assets.
